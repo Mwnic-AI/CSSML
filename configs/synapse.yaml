@@ -1,0 +1,9 @@
+# arguments for dataset
+dataset: synapse
+nclass: 9
+data_root: ''
+
+# arguments for model
+multi_grid: True
+replace_stride_with_dilation: [False, True, True]
+dilations: [12, 24, 36]

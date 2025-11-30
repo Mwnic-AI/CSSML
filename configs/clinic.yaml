@@ -1,0 +1,9 @@
+# arguments for dataset
+dataset: clinic
+nclass: 2
+data_root: ''
+
+# arguments for model
+multi_grid: False
+replace_stride_with_dilation: [False, False, True]
+dilations: [6, 12, 18]
